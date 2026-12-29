@@ -5,6 +5,7 @@ An enterprise-grade, evidence-grounded **Clinical Decision Support (CDS)** and *
 ---
 
 
+## 🌟 Key Features
 * **🔬 Multi-Guideline Hybrid Retrieval Engine**:
   * Dual dense (Qdrant semantic vector search via `text-embedding-004`) + lexical (BM25) reciprocal rank fusion (RRF).
   * Strict guideline isolation & `@` mention targeting (`@WHO`, `@ESC`, `@CDC`, `@NICE`, `@USPSTF`).
